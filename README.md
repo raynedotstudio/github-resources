@@ -40,6 +40,8 @@ Each has `release` and `beta`, with `macos`, `windows` and `linux` artwork as SV
 
 Each channel has `light`, `light-wordmark`, `dark` and `dark-wordmark`. A disk image can only hold one background, so pick one.
 
+The wordmark ones are labelled PREVIEW in `beta` and EXPERIMENTAL in `alpha`.
+
 | | 600×400 window | 1200×800 window |
 |---|---|---|
 | Background | `background-600x400-window.png` | `background.tiff` |
