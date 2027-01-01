@@ -1,0 +1,275 @@
+<svg width="1250" height="1250" viewBox="0 0 1250 1250" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>Rise Media Player Core</title>
+<g clip-path="url(#core-logo-beta-macos-outline)">
+<g id="core-logo-beta-macos-backdrop" filter="url(#core-logo-beta-macos-rim)"><g clip-path="url(#core-logo-beta-macos-outline)">
+<g id="core-logo-beta-macos-waves">
+<g filter="url(#core-logo-beta-macos-wave0)"><g>
+<path d="M0 0H1250V1250H0Z" fill="url(#core-logo-beta-macos-blue)"/>
+<path d="M0 0H1250V1250H0Z" fill="#3DBCF2" fill-opacity="0.125"/>
+</g></g>
+<g filter="url(#core-logo-beta-macos-wave1)"><g>
+<path d="M696.921 154.572C664.319 64.3381 577.96 0 476.482 0H0V1250H1250V1015.63C1250 1080.35 1197.53 1132.81 1132.81 1132.81C1082.09 1132.81 1039.02 1100.58 1022.71 1055.48L696.921 154.572Z" fill="url(#core-logo-beta-macos-purple)"/>
+<path d="M696.921 154.572C664.319 64.3381 577.96 0 476.482 0H0V1250H1250V1015.63C1250 1080.35 1197.53 1132.81 1132.81 1132.81C1082.09 1132.81 1039.02 1100.58 1022.71 1055.48L696.921 154.572Z" fill="#AF30CF" fill-opacity="0.1875"/>
+</g></g>
+<g filter="url(#core-logo-beta-macos-wave2)"><g>
+<path d="M795.156 1095.34C827.746 1185.6 914.133 1250 1015.62 1250H0V0H234.375C335.853 0 422.212 64.3381 454.813 154.572L795.156 1095.34Z" fill="url(#core-logo-beta-macos-orange)"/>
+<path d="M795.156 1095.34C827.746 1185.6 914.133 1250 1015.62 1250H0V0H234.375C335.853 0 422.212 64.3381 454.813 154.572L795.156 1095.34Z" fill="#EF9510" fill-opacity="0.25"/>
+</g></g>
+</g>
+<g filter="url(#core-logo-beta-macos-band)"><g clip-path="url(#core-logo-beta-macos-bandClip)">
+<use xlink:href="#core-logo-beta-macos-waves" filter="url(#core-logo-beta-macos-blur)"/>
+<rect y="625" width="1250" height="625" fill="url(#core-logo-beta-macos-dark)" fill-opacity="0.875"/>
+<g filter="url(#core-logo-beta-macos-hazard)">
+<path d="M366.867 1250L41.0782 349.091H-201.029L124.76 1250Z" fill="url(#core-logo-beta-macos-yellow)" fill-opacity="0.96875"/>
+<path d="M851.082 1250L525.293 349.091H283.186L608.975 1250Z" fill="url(#core-logo-beta-macos-yellow)" fill-opacity="0.96875"/>
+<path d="M1335.16 1250L1009.38 349.091H767.268L1093.06 1250Z" fill="url(#core-logo-beta-macos-yellow)" fill-opacity="0.96875"/>
+</g>
+</g></g>
+</g></g>
+<g clip-path="url(#core-logo-beta-macos-glassClip)"><use xlink:href="#core-logo-beta-macos-backdrop" filter="url(#core-logo-beta-macos-frost)"/></g>
+<g filter="url(#core-logo-beta-macos-glass)"><path d="M531.01 227.13L540.32 194.65Q553.00 150.43 598.74 145.72A480 480 0 0 1 651.26 145.72Q697.00 150.43 709.68 194.65L718.99 227.13A83.59 83.59 0 0 0 839.88 277.20L869.43 260.82Q909.66 238.52 945.33 267.53A480 480 0 0 1 982.47 304.67Q1011.48 340.34 989.18 380.57L972.80 410.12A83.59 83.59 0 0 0 1022.87 531.01L1055.35 540.32Q1099.57 553.00 1104.28 598.74A480 480 0 0 1 1104.28 651.26Q1099.57 697.00 1055.35 709.68L1022.87 718.99A83.59 83.59 0 0 0 972.80 839.88L989.18 869.43Q1011.48 909.66 982.47 945.33A480 480 0 0 1 945.33 982.47Q909.66 1011.48 869.43 989.18L839.88 972.80A83.59 83.59 0 0 0 718.99 1022.87L709.68 1055.35Q697.00 1099.57 651.26 1104.28A480 480 0 0 1 598.74 1104.28Q553.00 1099.57 540.32 1055.35L531.01 1022.87A83.59 83.59 0 0 0 410.12 972.80L380.57 989.18Q340.34 1011.48 304.67 982.47A480 480 0 0 1 267.53 945.33Q238.52 909.66 260.82 869.43L277.20 839.88A83.59 83.59 0 0 0 227.13 718.99L194.65 709.68Q150.43 697.00 145.72 651.26A480 480 0 0 1 145.72 598.74Q150.43 553.00 194.65 540.32L227.13 531.01A83.59 83.59 0 0 0 277.20 410.12L260.82 380.57Q238.52 340.34 267.53 304.67A480 480 0 0 1 304.67 267.53Q340.34 238.52 380.57 260.82L410.12 277.20A83.59 83.59 0 0 0 531.01 227.13ZM787.75 560.32C825.01 581.50 843.64 592.09 849.86 605.97C855.29 618.08 855.29 631.92 849.86 644.03C843.64 657.91 825.01 668.50 787.75 689.68L559.32 819.53C522.80 840.29 504.54 850.67 489.57 849.03C476.51 847.59 464.67 840.71 456.97 830.06C448.15 817.86 448.15 796.86 448.15 754.85V495.15C448.15 453.14 448.15 432.14 456.97 419.94C464.67 409.29 476.51 402.41 489.57 400.97C504.54 399.33 522.80 409.71 559.32 430.47L787.75 560.32Z" fill="url(#core-logo-beta-macos-white)" fill-rule="evenodd"/></g>
+</g>
+<defs>
+<filter id="core-logo-beta-macos-wave0" x="-200" y="-200" width="1650" height="1650" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="base"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hard"/>
+<feBlend in="SourceGraphic" in2="base" result="shape"/>
+<feOffset in="hard" dx="-125" dy="125"/>
+<feGaussianBlur stdDeviation="62.5"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.239 0 0 0 0 0.737 0 0 0 0 0.949 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="shape" result="i0"/>
+<feOffset in="hard" dx="-62.5" dy="62.5"/>
+<feGaussianBlur stdDeviation="31.25"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.239 0 0 0 0 0.737 0 0 0 0 0.949 0 0 0 0.125 0"/>
+<feBlend mode="normal" in2="i0" result="i1"/>
+<feOffset in="hard" dx="0" dy="25"/>
+<feGaussianBlur stdDeviation="8.75"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="i1" result="i2"/>
+</filter>
+<filter id="core-logo-beta-macos-wave1" x="-200" y="-200" width="1650" height="1650" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="base"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hard"/>
+<feOffset in="hard" dx="50" dy="0"/>
+<feGaussianBlur stdDeviation="50"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.118 0 0 0 0 0.212 0 0 0 0 0.353 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="base" result="d0"/>
+<feOffset in="hard" dx="25" dy="0"/>
+<feGaussianBlur stdDeviation="25"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.0625 0"/>
+<feBlend mode="normal" in2="d0" result="d1"/>
+<feBlend in="SourceGraphic" in2="d1" result="shape"/>
+<feOffset in="hard" dx="-125" dy="125"/>
+<feGaussianBlur stdDeviation="62.5"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.686 0 0 0 0 0.188 0 0 0 0 0.812 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="shape" result="i0"/>
+<feOffset in="hard" dx="-62.5" dy="62.5"/>
+<feGaussianBlur stdDeviation="31.25"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.765 0 0 0 0 0.392 0 0 0 0 0.859 0 0 0 0.125 0"/>
+<feBlend mode="normal" in2="i0" result="i1"/>
+<feOffset in="hard" dx="0" dy="25"/>
+<feGaussianBlur stdDeviation="8.75"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.3125 0"/>
+<feBlend mode="normal" in2="i1" result="i2"/>
+</filter>
+<filter id="core-logo-beta-macos-wave2" x="-200" y="-200" width="1650" height="1650" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="base"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hard"/>
+<feOffset in="hard" dx="50" dy="0"/>
+<feGaussianBlur stdDeviation="50"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.345 0 0 0 0 0.094 0 0 0 0 0.408 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="base" result="d0"/>
+<feOffset in="hard" dx="25" dy="0"/>
+<feGaussianBlur stdDeviation="25"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.0625 0"/>
+<feBlend mode="normal" in2="d0" result="d1"/>
+<feBlend in="SourceGraphic" in2="d1" result="shape"/>
+<feOffset in="hard" dx="-125" dy="125"/>
+<feGaussianBlur stdDeviation="62.5"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.937 0 0 0 0 0.584 0 0 0 0 0.063 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="shape" result="i0"/>
+<feOffset in="hard" dx="-62.5" dy="62.5"/>
+<feGaussianBlur stdDeviation="31.25"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.953 0 0 0 0 0.688 0 0 0 0 0.298 0 0 0 0.125 0"/>
+<feBlend mode="normal" in2="i0" result="i1"/>
+<feOffset in="hard" dx="0" dy="25"/>
+<feGaussianBlur stdDeviation="8.75"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.375 0"/>
+<feBlend mode="normal" in2="i1" result="i2"/>
+</filter>
+<filter id="core-logo-beta-macos-glass" x="-200" y="-200" width="1650" height="1650" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="base"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hard"/>
+<feOffset in="hard" dx="0" dy="125"/>
+<feGaussianBlur stdDeviation="62.5"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.0625 0"/>
+<feBlend mode="normal" in2="base" result="d0"/>
+<feOffset in="hard" dx="0" dy="50"/>
+<feGaussianBlur stdDeviation="50"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.345 0 0 0 0 0.094 0 0 0 0 0.408 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="d0" result="d1"/>
+<feOffset in="hard" dx="0" dy="25"/>
+<feGaussianBlur stdDeviation="25"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.0625 0"/>
+<feBlend mode="normal" in2="d1" result="d2"/>
+<feOffset in="hard" dx="-6.25" dy="0"/>
+<feGaussianBlur stdDeviation="3.125"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="d2" result="d3"/>
+<feOffset in="hard" dx="6.25" dy="0"/>
+<feGaussianBlur stdDeviation="3.125"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="d3" result="d4"/>
+<feBlend in="SourceGraphic" in2="d4" result="shape"/>
+<feOffset in="hard" dx="0" dy="-31.25"/>
+<feGaussianBlur stdDeviation="31.25"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.765 0 0 0 0 0.392 0 0 0 0 0.859 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="shape" result="i0"/>
+<feOffset in="hard" dx="0" dy="12"/>
+<feGaussianBlur stdDeviation="7"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.6 0"/>
+<feBlend mode="normal" in2="i0" result="i1"/>
+<feOffset in="hard" dx="0" dy="0"/>
+<feGaussianBlur stdDeviation="3"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.9 0"/>
+<feBlend mode="normal" in2="i1" result="i2"/>
+<feOffset in="hard" dx="0" dy="-5"/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.8 0"/>
+<feBlend mode="normal" in2="i2" result="i3"/>
+</filter>
+<filter id="core-logo-beta-macos-band" x="-200" y="-200" width="1650" height="1650" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="base"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hard"/>
+<feOffset in="hard" dx="0" dy="-50"/>
+<feGaussianBlur stdDeviation="50"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.345 0 0 0 0 0.094 0 0 0 0 0.408 0 0 0 0.094 0"/>
+<feBlend mode="normal" in2="base" result="d0"/>
+<feOffset in="hard" dx="0" dy="25"/>
+<feGaussianBlur stdDeviation="25"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.031 0"/>
+<feBlend mode="normal" in2="d0" result="d1"/>
+<feOffset in="hard" dx="0" dy="-6.25"/>
+<feGaussianBlur stdDeviation="3.125"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="d1" result="d2"/>
+<feBlend in="SourceGraphic" in2="d2" result="shape"/>
+<feOffset in="hard" dx="0" dy="-62.5"/>
+<feGaussianBlur stdDeviation="62.5"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.118 0 0 0 0 0.09 0 0 0 0 0.008 0 0 0 0.125 0"/>
+<feBlend mode="normal" in2="shape" result="i0"/>
+<feOffset in="hard" dx="0" dy="-31.25"/>
+<feGaussianBlur stdDeviation="31.25"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.29 0 0 0 0 0.231 0 0 0 0 0.02 0 0 0 0.125 0"/>
+<feBlend mode="normal" in2="i0" result="i1"/>
+<feOffset in="hard" dx="0" dy="23.44"/>
+<feGaussianBlur stdDeviation="8.79"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.375 0"/>
+<feBlend mode="normal" in2="i1" result="i2"/>
+</filter>
+<filter id="core-logo-beta-macos-hazard" x="-200" y="-200" width="1650" height="1650" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="base"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hard"/>
+<feOffset in="hard" dx="0" dy="0"/>
+<feGaussianBlur stdDeviation="50"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.055 0 0 0 0 0.043 0 0 0 0 0.004 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="base" result="d0"/>
+<feOffset in="hard" dx="0" dy="0"/>
+<feGaussianBlur stdDeviation="25"/>
+<feComposite in2="hard" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.0625 0"/>
+<feBlend mode="normal" in2="d0" result="d1"/>
+<feBlend in="SourceGraphic" in2="d1" result="shape"/>
+<feOffset in="hard" dx="0" dy="0"/>
+<feGaussianBlur stdDeviation="62.5"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.863 0 0 0 0 0.25 0 0 0 0.1875 0"/>
+<feBlend mode="normal" in2="shape" result="i0"/>
+<feOffset in="hard" dx="0" dy="0"/>
+<feGaussianBlur stdDeviation="31.25"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.91 0 0 0 0 0.51 0 0 0 0.125 0"/>
+<feBlend mode="normal" in2="i0" result="i1"/>
+<feOffset in="hard" dx="0" dy="25"/>
+<feGaussianBlur stdDeviation="8.75"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.375 0"/>
+<feBlend mode="normal" in2="i1" result="i2"/>
+</filter>
+<clipPath id="core-logo-beta-macos-bandClip"><rect y="815.48" width="1250" height="434.52"/></clipPath>
+<linearGradient id="core-logo-beta-macos-dark" x1="0" y1="625" x2="0" y2="1250" gradientUnits="userSpaceOnUse"><stop offset="0.31" stop-color="#4A3B05"/><stop offset="1" stop-color="#1E1702"/></linearGradient>
+<linearGradient id="core-logo-beta-macos-yellow" x1="0" y1="349.09" x2="0" y2="1250" gradientUnits="userSpaceOnUse"><stop offset="0.52" stop-color="#FFDC40"/><stop offset="1" stop-color="#EFA810"/></linearGradient>
+<filter id="core-logo-beta-macos-rim" x="-200" y="-200" width="1650" height="1650" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="base"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hard"/>
+<feBlend in="SourceGraphic" in2="base" result="shape"/>
+<feOffset in="hard" dx="0" dy="0"/>
+<feGaussianBlur stdDeviation="18"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0.35 0"/>
+<feBlend mode="color-dodge" in2="shape" result="i0"/>
+<feOffset in="hard" dx="0" dy="8"/>
+<feGaussianBlur stdDeviation="3.5"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 1 0"/>
+<feBlend mode="color-dodge" in2="i0" result="i1"/>
+<feOffset in="hard" dx="0" dy="7"/>
+<feGaussianBlur stdDeviation="3"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.45 0"/>
+<feBlend mode="screen" in2="i1" result="i2"/>
+<feOffset in="hard" dx="0" dy="-5"/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0.9 0"/>
+<feBlend mode="color-dodge" in2="i2" result="i3"/>
+<feOffset in="hard" dx="0" dy="-4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.35 0"/>
+<feBlend mode="screen" in2="i3" result="i4"/>
+<feOffset in="hard" dx="0" dy="0"/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feComposite in2="hard" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.22 0"/>
+<feBlend mode="screen" in2="i4" result="i5"/>
+</filter>
+<filter id="core-logo-beta-macos-blur" x="0" y="0" width="1250" height="1250" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="62.5" edgeMode="duplicate"/></filter>
+<filter id="core-logo-beta-macos-frost" x="0" y="0" width="1250" height="1250" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="30" edgeMode="duplicate"/><feColorMatrix type="saturate" values="1.35"/><feComponentTransfer><feFuncR type="linear" slope="1.2" intercept="0.1"/><feFuncG type="linear" slope="1.2" intercept="0.14"/><feFuncB type="linear" slope="1.2" intercept="0.08"/></feComponentTransfer></filter>
+<clipPath id="core-logo-beta-macos-outline"><path d="M750.0 0c175.02 0.00 262.52 0.00 329.37 34.06a312.5 312.5 0 0 1 136.57 136.57c34.06 66.85 34.06 154.36 34.06 329.37V750.0c0.00 175.02 0.00 262.52 -34.06 329.37a312.5 312.5 0 0 1 -136.57 136.57c-66.85 34.06 -154.36 34.06 -329.37 34.06H500.0c-175.02 0.00 -262.52 0.00 -329.37 -34.06a312.5 312.5 0 0 1 -136.57 -136.57c-34.06 -66.85 -34.06 -154.36 -34.06 -329.37V500.0c0.00 -175.02 0.00 -262.52 34.06 -329.37a312.5 312.5 0 0 1 136.57 -136.57c66.85 -34.06 154.36 -34.06 329.37 -34.06Z"/></clipPath>
+<clipPath id="core-logo-beta-macos-glassClip"><path d="M531.01 227.13L540.32 194.65Q553.00 150.43 598.74 145.72A480 480 0 0 1 651.26 145.72Q697.00 150.43 709.68 194.65L718.99 227.13A83.59 83.59 0 0 0 839.88 277.20L869.43 260.82Q909.66 238.52 945.33 267.53A480 480 0 0 1 982.47 304.67Q1011.48 340.34 989.18 380.57L972.80 410.12A83.59 83.59 0 0 0 1022.87 531.01L1055.35 540.32Q1099.57 553.00 1104.28 598.74A480 480 0 0 1 1104.28 651.26Q1099.57 697.00 1055.35 709.68L1022.87 718.99A83.59 83.59 0 0 0 972.80 839.88L989.18 869.43Q1011.48 909.66 982.47 945.33A480 480 0 0 1 945.33 982.47Q909.66 1011.48 869.43 989.18L839.88 972.80A83.59 83.59 0 0 0 718.99 1022.87L709.68 1055.35Q697.00 1099.57 651.26 1104.28A480 480 0 0 1 598.74 1104.28Q553.00 1099.57 540.32 1055.35L531.01 1022.87A83.59 83.59 0 0 0 410.12 972.80L380.57 989.18Q340.34 1011.48 304.67 982.47A480 480 0 0 1 267.53 945.33Q238.52 909.66 260.82 869.43L277.20 839.88A83.59 83.59 0 0 0 227.13 718.99L194.65 709.68Q150.43 697.00 145.72 651.26A480 480 0 0 1 145.72 598.74Q150.43 553.00 194.65 540.32L227.13 531.01A83.59 83.59 0 0 0 277.20 410.12L260.82 380.57Q238.52 340.34 267.53 304.67A480 480 0 0 1 304.67 267.53Q340.34 238.52 380.57 260.82L410.12 277.20A83.59 83.59 0 0 0 531.01 227.13ZM787.75 560.32C825.01 581.50 843.64 592.09 849.86 605.97C855.29 618.08 855.29 631.92 849.86 644.03C843.64 657.91 825.01 668.50 787.75 689.68L559.32 819.53C522.80 840.29 504.54 850.67 489.57 849.03C476.51 847.59 464.67 840.71 456.97 830.06C448.15 817.86 448.15 796.86 448.15 754.85V495.15C448.15 453.14 448.15 432.14 456.97 419.94C464.67 409.29 476.51 402.41 489.57 400.97C504.54 399.33 522.80 409.71 559.32 430.47L787.75 560.32Z" clip-rule="evenodd"/></clipPath>
+<linearGradient id="core-logo-beta-macos-blue" x1="0" y1="0" x2="0" y2="1250" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3DBCF2"/><stop offset="1" stop-color="#3C6CB3"/></linearGradient>
+<linearGradient id="core-logo-beta-macos-purple" x1="0" y1="0" x2="0" y2="1250" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#AF30CF"/><stop offset="1" stop-color="#4B2DC2"/></linearGradient>
+<linearGradient id="core-logo-beta-macos-orange" x1="0" y1="0" x2="0" y2="1250" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#EF9510"/><stop offset="1" stop-color="#D11E89"/></linearGradient>
+<linearGradient id="core-logo-beta-macos-white" x1="0" y1="155" x2="0" y2="1095" gradientUnits="userSpaceOnUse"><stop offset="0.065" stop-color="white" stop-opacity="0.8"/><stop offset="0.935" stop-color="white" stop-opacity="0.68"/></linearGradient>
+</defs>
+</svg>
